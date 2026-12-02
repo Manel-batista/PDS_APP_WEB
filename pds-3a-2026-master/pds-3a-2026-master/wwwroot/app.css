@@ -58,3 +58,17 @@ h1:focus {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
 }
+
+/* Melhoria visual dos botões */
+.btn {
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #155a9e;
+    border-color: #124e89;
+}
+
+.btn-primary:active {
+    background-color: #124e89;
+}
